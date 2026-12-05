@@ -1,4 +1,4 @@
-{% set filename =  page.components | slice(start=1, end=2) | join() %}
+{% set filename = page.components[1:2] | join(sep="") %}
 {% set filepath = "recipes/" ~ filename ~ ".webp" %}
 {% set image_metadata = get_image_metadata(path=filepath, allow_missing=true) %}
 <div class='container'>

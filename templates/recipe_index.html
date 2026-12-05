@@ -7,7 +7,7 @@
   {% for page in section.pages %}
   <section class="info">
   <div class="info row" >
-     {% set filename =  page.components | slice(start=1, end=2) | join() %}
+     {% set filename = page.components[1:2] | join(sep="") %}
      {% set filepath = "recipes/" ~ filename ~ ".webp" %}
      {% set image_metadata = get_image_metadata(path=filepath, allow_missing=true) %}
      {% if image_metadata %}
@@ -26,7 +26,7 @@
         </div>
         {% if page.description %}
         <div class="row">
-           {{ page.description | safe | truncate }}
+           {{ page.description | safe | truncate(length=255) }}
         </div>
         {% endif %}
      </div>
