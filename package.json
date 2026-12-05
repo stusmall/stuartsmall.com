@@ -1,0 +1,20 @@
+{
+  "name": "stuartsmall-com",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build tooling and vendored front-end assets for stuartsmall.com",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "recipes": "cargo build --release --manifest-path build-md/Cargo.toml && cargo run --release --manifest-path build-md/Cargo.toml -- content/recipes",
+    "build": "npm run vendor && npm run recipes && zola build",
+    "dev": "node scripts/dev.mjs",
+    "clean": "cargo clean --manifest-path build-md/Cargo.toml && rm -rf public"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.0.0",
+    "bootstrap": "^5.3.2"
+  }
+}

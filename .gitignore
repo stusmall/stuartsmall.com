@@ -5,3 +5,7 @@
 target
 /.direnv
 /static/processed_images/
+
+# Vendored by `npm run vendor` from node_modules
+/node_modules/
+/static/vendor/

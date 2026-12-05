@@ -19,6 +19,7 @@ pkgs.mkShell {
   buildInputs = [
     rust_toolchain
     pkgs.libwebp
+    pkgs.nodejs
     pkgs.zola
   ];
 }
