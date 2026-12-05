@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 
 {% block content %}
-   {% if page.path is starting_with("/recipes") %}
+   {% if page.path is starting_with(pat="/recipes") %}
      {% include "recipe_entry.html" %}
-   {% elif page.path is starting_with("/blog") %}
+   {% elif page.path is starting_with(pat="/blog") %}
      {% include "blog_entry.html" %}
    {% else %}
      {{ throw(message="Unsure which template to use!") }}

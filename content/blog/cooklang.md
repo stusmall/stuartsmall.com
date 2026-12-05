@@ -209,7 +209,7 @@ Currently, the best solution for this is referencing actions by git commit rathe
 the version.
 
 After vetting the actions I wanted to use I came up with this workflow file:
-
+{% raw %}
 ```yaml
 name: Build and Deploy to Netlify
 on:
@@ -249,7 +249,7 @@ jobs:
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
         timeout-minutes: 1
 ```
-
+{% endraw %}
 Now we are live!  On any PR it will build and deploy a preview version of the site. This lets you test and verify it
 before merging. Then once it is on main it will build and deploy it to the production site. No fuss, no muss, no
 human interaction outside the PR. The way a deploy should be.

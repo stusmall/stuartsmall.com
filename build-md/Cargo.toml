@@ -6,9 +6,9 @@ edition = "2021"
 
 [dependencies]
 clap = {version = "4", features = ["derive"] }
-cooklang = "0.17"
+cooklang = "0.23"
 once_cell = "1.1"
 serde = { version = "1", features = ["derive"] }
 serde_yaml = "0.9"
-toml = "0.8"
+toml = "1"
 textwrap = { version = "0.16", features = ["terminal_size"] }

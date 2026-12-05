@@ -9,7 +9,7 @@
                 <h3 class="title"> {{ page.title }} </h3>
             </a>
             <p>
-                {{ page.content | safe | striptags | truncate }}
+                {{ page.content | safe | striptags | truncate(length=255) }}
             </p>
 
             <div class='info'>
